@@ -6,22 +6,31 @@
   },
   "metadata": {
     "description": "WriteGooder, a free writing skill from the makers of Concierge LLM.",
-    "version": "2.1.0"
+    "version": "3.0.0"
   },
   "plugins": [
     {
       "name": "write-gooder",
-      "description": "Makes Claude find out who is talking and what you think before it writes, then write once from notes, as you, to one reader.",
-      "version": "2.1.0",
-      "author": { "name": "Concierge LLM" },
+      "description": "Makes Claude work out what you mean, then write it in new sentences a person would say, without inventing a fact.",
+      "version": "3.0.0",
+      "author": {
+        "name": "Concierge LLM"
+      },
       "homepage": "https://conciergellm.com/writegooder/?s=plugin&c=writegooder",
       "repository": "https://github.com/conciergellm/writegooder",
       "license": "MIT",
       "category": "writing",
-      "keywords": ["writing", "voice", "editing", "skill"],
+      "keywords": [
+        "writing",
+        "voice",
+        "editing",
+        "skill"
+      ],
       "source": "./",
       "strict": false,
-      "skills": ["./write-gooder"]
+      "skills": [
+        "./write-gooder"
+      ]
     }
   ]
 }
