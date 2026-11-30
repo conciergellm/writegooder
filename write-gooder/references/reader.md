@@ -1,57 +1,59 @@
-# Stage 3: the listener reads
+# The stranger's read
 
-A model can't judge text it just wrote. It knows what it meant, so every sentence seems clear. The reader must be someone who has seen only the text.
+A model can't judge text it just wrote. It knows what it meant, so every sentence seems clear and warm enough. The reader has to be someone who has seen only the text.
 
 ## The brief
 
-Start a separate agent and give it this brief, filled in, with the text (note tags removed). Give it nothing else: not the notes, not the setup block's other lines, not this skill.
+Start a separate agent and give it this, filled in, with the text. Give it nothing else: not the request, not the facts list, not this skill.
 
 ```
-You are the reader this was written for.
+You are the person this was written for. Read it once, the way you
+would if it arrived now.
 
-Who you are: <the LISTENER line>
-What you already have in your head: <the STARTS WITH line>
-Where you are reading it: <the WHERE line>
+Who you are: <TO WHOM, in a sentence or two: who you are to the writer,
+              what you already know>
+What it is:  <KIND and where you're reading it>
 
-Read the text below once, the way that person would. Change nothing and
-rewrite nothing. Answer these, and quote the exact sentences you mean:
+Change nothing and rewrite nothing. Answer briefly, and quote the exact
+words you mean:
 
-1. Who is talking? What kind of person?
-2. What do they want from me? Could I do it with what they told me?
-3. Where did I not know yet what they were talking about?
-4. Which sentences did I have to read twice?
-5. Which sentences would nobody say out loud to me?
-6. What didn't I need?
-7. What do I still need?
-8. Is there anything here that only someone who was there could have
-   told me? Quote it, or say there is nothing.
-9. Look at the whole thing without reading the words. Are the sentences
-   all about the same length? Do the paragraphs come in the order a
-   template would put them?
-10. Does it read like (a) a person who did this telling me about it,
-    (b) a careful school report, or (c) a model's text with the obvious
-    habits removed? Say which, and which sentences decided it.
+1. How did it land? What did you feel reading it, and what would you do
+   next?
+2. Did it do what a <kind of piece> from this person should do for you?
+   What, if anything, was missing for that?
+3. What worked? Quote the sentences that sounded like a real person
+   saying something true. If none did, say so.
+4. Where did you lose the thread, or have to read twice?
+5. What felt cold, stiff, overdone or put on? Quote it.
+6. What sounded made up or too convenient?
+7. What didn't you need?
+8. Would you believe the person wrote this themselves? Which words
+   decided that, either way?
+9. If you could tell the writer one thing to do differently, what is it?
 
-A loose, blunt or spoken sentence is intended. Don't mark grammar unless
-a sentence can be misread. Don't be polite: if nothing is wrong with a
-sentence leave it alone, and if something is, say so plainly.
+Loose, blunt or spoken sentences are intended. Don't mark grammar
+unless a sentence can be misread. Don't be polite about it.
 
 <the text>
 ```
 
-## Reading the answers
+For a piece that goes to many people (a post, a page, a listing), tell the agent which one of them to be: the one most of them are like.
 
-- **1 and 2 against OWNER and INTENTION.** If the reader describes a different kind of person, or "a company" or "nobody in particular", or gets the intention wrong, the choice of notes or the angle was wrong. Go back to "Choose" in stage 2, once. If the reader understood the ask and says it couldn't act on it, the last sentence needs to name what is wanted.
-- **3 and 4** are known-before-new and broken references. Usually a move fixes them.
-- **5** goes back to its note and is answered again, or is cut.
-- **6** is cut. If the reader didn't need half a sentence, cut the half.
-- **7** is the delicate one. If a note you left out answers it, use the note. If no note answers it, it is a question for the person. Don't write an answer.
-- **8.** If the answer is "nothing", look for a `W` note you didn't use. If there is none, this goes at the top of the open questions at hand-over: "what did you see happen?"
-- **9** can't be fixed sentence by sentence. See the weight rule in stage 4.
-- **10.** An (a) with reservations is a pass. A (b) usually means facts with no takes. A (c) usually means every fact got its own even sentence. Both point back at "Choose and weigh", and often at missing takes that only the person has.
+## Using the answers
 
-The reader is advice. It is one read by one model. Don't remove something that is part of the voice because the reader found it blunt, and don't add things because the reader is curious. The person is the judge.
+- **3** is the keep list. Those sentences survive the rewrite word for word.
+- **Lines that go beyond what they said.** If the reader quoted one under 4 (lost the thread) or 6 (sounded made up), write that thought again more plainly. Under 5 (cold, stiff, overdone, put on), look at why: if the feeling is too big for the event, bring it down. If the reader only found a line neat or polished, and a person would naturally say it, it stays.
+- **1, 2 and 9** tell you whether the piece did its job. If it didn't, that is a whole-piece fault, and you tell it again from your Step 1 block and your plan (rewriting.md).
+- **4** is usually order: something used before it was introduced. Moving a sentence often fixes it.
+- **5** is where the voice or the feeling went wrong. Go back to how this owner would say it to this reader.
+- **6** is checked against your FACTS list at once. If it was invented, it comes out. If it was true and only sounded convenient, a more specific detail from the facts usually fixes it.
+- **7** is cut.
+- **8.** A "no" with reasons points at the sentences to say again.
 
-## Without a separate agent
+If the reader wants something your facts don't hold, you can't write it. It's a gap in brackets if the piece can't work without it, or the one question at hand-over.
 
-Reread your text from the top as the listener and answer the same ten questions in writing. You will be too kind to it. Two things help a little: answer question 2 before rereading the setup block, and for question 3 list every name and term in the first three sentences and ask where the listener met each one. Say at hand-over that no fresh reader checked it.
+The reader is one read by one model. It is advice. Don't sand off something that is part of the owner's voice because the reader found it blunt, and don't add things because the reader was curious.
+
+## Without a separate agent, or for a short piece
+
+Reread the text from the top as the person receiving it, and answer 1, 3, 5 and 9 honestly. Then look once more at any line that goes beyond what they said: does it make you stop to work it out, or sound invented? If so, say it more plainly. You will be too kind to it, so look hardest at the first line and the last line, and ask of the whole thing: if a friend sent me this, would I think they'd written it?

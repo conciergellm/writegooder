@@ -1,8 +1,8 @@
 # The habits (the faux pas list)
 
-Open this file at stage 4, repair, and not before. Reading these phrases just before you write makes you more likely to write them. When a sentence shows a habit, don't patch it: cut it, or go back to its notes and answer the listener's question again.
+Open this file only at the end, for the last pass of the repair, and not before. Reading these phrases just before you write makes you more likely to write them. When a sentence shows a habit, don't patch it: cut it, or say that one thing again the way the person would say it to the reader.
 
-Each one has how to spot it, why a reader notices it, a before and after, and the neighbour it tends to come back as once you remove it.
+Each one has how to spot it, why a reader notices it, a before and after, and the neighbor it tends to come back as once you remove it.
 
 The pairs marked (article) come from a real article that was rewritten and that its owner then said sounded better. The others were written for this file to cover emails and replies, and nobody has signed them off, so trust the marked ones more.
 
@@ -26,7 +26,7 @@ Sentence habits
 15. Dressed-up "is" and "has"
 16. The verdict line
 17. Two words for one
-18. Favourite words of the moment
+18. Favorite words of the moment
 19. The same skeleton again and again
 
 Shape habits
@@ -56,7 +56,7 @@ After (article): We're posting the numbers because when we were picking models, 
 
 The after still has a quote, but now it is what those posts said, placed where a person would say it. It also has a "we" who went looking.
 
-Neighbour: the hyphen pile ("the best-local-LLM-for-a-3090 kind of post"). Same problem.
+Neighbor: the hyphen pile ("the best-local-LLM-for-a-3090 kind of post"). Same problem.
 
 ### 2. A sentence with no subject you can hear
 
@@ -68,7 +68,7 @@ After (article): Along the way we kept a record of how fast each model was and w
 
 The complaint about other posts is gone. What is left is what we did, with a subject you can hear.
 
-Neighbour: "Fewer of them tell you". The subject is back but the sentence is still half of a setup and turn (habit 3).
+Neighbor: "Fewer of them tell you". The subject is back but the sentence is still half of a setup and turn (habit 3).
 
 ### 3. Setup and turn
 
@@ -80,7 +80,7 @@ After (article): We ran two sets of tasks. The first is eight simple questions t
 
 The lesson was cut. Describing the two tests makes the same point without a speech.
 
-Neighbour: one sentence with "but" or "while" that keeps the same balance ("While tokens per second tells you X, it doesn't tell you Y"). If the first half is only there to be knocked down, cut it.
+Neighbor: one sentence with "but" or "while" that keeps the same balance ("While tokens per second tells you X, it doesn't tell you Y"). If the first half is only there to be knocked down, cut it.
 
 ### 4. Contrast lines
 
@@ -96,7 +96,7 @@ After: We built it for editors who already know what they want and lose their ev
 
 Why readers notice: the "not" half argues with something nobody said. Say what the thing is.
 
-Neighbour: "rather than", "instead of", "as opposed to", "more than just". A real contrast is fine when someone really did believe the other thing, as in "We expected the 27B to be the better agent, but it took twice as long."
+Neighbor: "rather than", "instead of", "as opposed to", "more than just". A real contrast is fine when someone really did believe the other thing, as in "We expected the 27B to be the better agent, but it took twice as long."
 
 ### 5. The short fragment for effect
 
@@ -120,7 +120,7 @@ After (article): cut. The paragraph had already said so.
 
 Short sentences are allowed ("We only have that figure for those two"). The test is whether it gives information or strikes a pose.
 
-Neighbour: the one-line paragraph. The fragment gets a line to itself and looks even more like a slogan.
+Neighbor: the one-line paragraph. The fragment gets a line to itself and looks even more like a slogan.
 
 ### 6. Triplets
 
@@ -134,7 +134,7 @@ After: It runs on your own PC, so nothing you give it leaves the room. Setting i
 
 A list of three real things is fine ("an i9-13900K with 128 GB of RAM and two 3090s"). Ask whether there were really three, and whether each one would survive on its own.
 
-Neighbour: two matched pairs ("fast and private, simple and cheap").
+Neighbor: two matched pairs ("fast and private, simple and cheap").
 
 ### 7. Em dashes and the colon reveal
 
@@ -146,7 +146,7 @@ After: We tried the smaller model first, which was a mistake because it failed h
 
 Why: the dash is a held breath before a reveal. In speech a person would say "because" or "which" and keep going.
 
-Neighbour: semicolons, colons, a parenthesis, three dots. If the sentence still pauses for effect, it hasn't been rebuilt. A colon before an actual list is ordinary.
+Neighbor: semicolons, colons, a parenthesis, three dots. If the sentence still pauses for effect, it hasn't been rebuilt. A colon before an actual list is ordinary.
 
 ### 8. A question asked so you can answer it
 
@@ -158,7 +158,7 @@ After: One card has been enough for us.
 
 A real question to the reader, one you want answered, is fine ("If you've run these on other hardware, post your numbers").
 
-Neighbour: "You might ask whether one card is enough." Same thing with more words.
+Neighbor: "You might ask whether one card is enough." Same thing with more words.
 
 ### 9. A thing doing a person's job
 
@@ -174,7 +174,7 @@ After (article): The table is also on our site and we'll update it there as we t
 
 Put a person in the subject where you can: we noticed, we stopped using it, I'd pick.
 
-Neighbour: the passive ("it was found that"). The person is still missing.
+Neighbor: the passive ("it was found that"). The person is still missing.
 
 ### 10. Announcing instead of saying
 
@@ -186,7 +186,7 @@ After: We only tested on Windows.
 
 Delete the announcement and see whether anything is missing. Usually nothing is.
 
-Neighbour: "One thing to mention:" or "Quick note:".
+Neighbor: "One thing to mention:" or "Quick note:".
 
 ### 11. Telling the reader what they think
 
@@ -198,7 +198,7 @@ After (article): One thing we underrated at the start is prompt speed.
 
 The writer doesn't know what the reader thinks. The writer does know what they themselves got wrong, and saying that is more believable.
 
-Neighbour: "surprisingly", "it turns out". Say who was surprised and by what ("The 8B surprised us a little").
+Neighbor: "surprisingly", "it turns out". Say who was surprised and by what ("The 8B surprised us a little").
 
 ### 12. Stock words
 
@@ -210,7 +210,7 @@ After: It opens Premiere and After Effects on your PC and works in the project y
 
 A stock word almost always stands where a fact should be. Find the fact. If there isn't one, cut the sentence.
 
-Neighbour: a fancier word for the same nothing ("effortlessly", "frictionless").
+Neighbor: a fancier word for the same nothing ("effortlessly", "frictionless").
 
 ### 13. The "-ing" tail
 
@@ -222,7 +222,7 @@ After: The 8B failed half the longer jobs, so we stopped using it for agent work
 
 End the sentence when the fact ends. If the tail holds a second fact, give it its own sentence with its own subject, or join it with "so" or "and".
 
-Neighbour: "which highlights", "and this shows". If the tail was only a comment on the fact, cut it.
+Neighbor: "which highlights", "and this shows". If the tail was only a comment on the fact, cut it.
 
 ### 14. Nouns where a verb would do
 
@@ -234,7 +234,7 @@ After: We run the model on the PC, so nobody pays per token.
 
 Ask who did what, and write that with the person as subject and the action as the verb.
 
-Neighbour: "the fact that we run it locally means". Still a noun phrase as the subject.
+Neighbor: "the fact that we run it locally means". Still a noun phrase as the subject.
 
 ### 15. Dressed-up "is" and "has"
 
@@ -244,7 +244,7 @@ Before: The second card serves as a dedicated resource for creative apps.
 
 After: The second card is free for Premiere and After Effects.
 
-Neighbour: "works as", "doubles as". Use them only when the thing really has two jobs.
+Neighbor: "works as", "doubles as". Use them only when the thing really has two jobs.
 
 ### 16. The verdict line
 
@@ -256,7 +256,7 @@ After: It finished all six jobs on one card, which is the result we cared about 
 
 If the thing matters, say to whom and why in the same sentence. If you can't, the line was only there for weight, so cut it.
 
-Neighbour: "That's the important bit." "Which is the whole point."
+Neighbor: "That's the important bit." "Which is the whole point."
 
 ### 17. Two words for one
 
@@ -268,9 +268,9 @@ After: It does the repetitive jobs for editors.
 
 Keep a pair when the two words mean different things and both are needed.
 
-Neighbour: three words. See triplets.
+Neighbor: three words. See triplets.
 
-### 18. Favourite words of the moment
+### 18. Favorite words of the moment
 
 The lists change with each model, and when one word is trained out another takes its place, so check for any word you notice yourself using in every piece. Known ones as of late 2026: quietly, matters, steady, practical, dependable, prioritize, genuinely, honest (as in "the honest answer"), load-bearing, surface (as a verb), unpack, lean into, landscape, navigate, "a testament to", "plays a key role", "it's important to note". Claude's own are genuinely, honest, load-bearing and surface.
 
@@ -282,7 +282,7 @@ Spot it: strip the words and look at the build of each sentence. Subject, verb, 
 
 Fix: this comes right when the listener pass is done properly, because speech has questions, asides, a very long sentence when the thought is long and a short one when it is short. Don't shuffle lengths on purpose. Retell the paragraph and let the content set the build.
 
-Neighbour: a deliberate long, short, long, short pattern.
+Neighbor: a deliberate long, short, long, short pattern.
 
 ---
 
@@ -304,7 +304,7 @@ The 8B surprised us a little. It got all eight simple questions right and was th
 
 The bold line was a conclusion handed over before the evidence. The after tells what happened and lets the reader conclude.
 
-Neighbour: italic lead-ins, "First," "Second," "Third,", or a colon after the first few words of each paragraph.
+Neighbor: italic lead-ins, "First," "Second," "Third,", or a colon after the first few words of each paragraph.
 
 ### 21. A header over every paragraph
 
@@ -316,7 +316,7 @@ After (article): "Setup", "Results", "What we noticed", "In daily use", "Gaps"
 
 Nine sections became five, and the headers became labels of a word or two. A reply or an email usually has none.
 
-Neighbour: bold lines standing alone as headers.
+Neighbor: bold lines standing alone as headers.
 
 ### 22. Bullets where there is a story
 
@@ -331,7 +331,7 @@ After (article): We ran two sets of tasks. The first is eight simple questions t
 
 Keep bullets and tables for things that are lists and tables: parts, prices, measurements. The article kept its results table.
 
-Neighbour: a paragraph that is still a list ("First there's the quick check. Then there's the multi-step check.").
+Neighbor: a paragraph that is still a list ("First there's the quick check. Then there's the multi-step check.").
 
 ### 23. Paragraphs all the same size
 
@@ -339,7 +339,7 @@ Spot it: every paragraph is three or four sentences, and each ends on its strong
 
 Fix: let content set the size. In the article after the rewrite, one paragraph is a single sentence listing the three models and the one after it is three sentences. If a paragraph's last sentence only restates the paragraph, cut it.
 
-Neighbour: alternating long, short, long, short on purpose. That is a pattern too.
+Neighbor: alternating long, short, long, short on purpose. That is a pattern too.
 
 ### 24. Openers
 
@@ -355,7 +355,7 @@ After: The invoice for the March shoot is attached. It's the same amount as the 
 
 Start with the answer or with who you are and why you're writing.
 
-Neighbour: "Short answer:" followed by the answer. Just give the answer.
+Neighbor: "Short answer:" followed by the answer. Just give the answer.
 
 ### 25. Closing lines
 
@@ -367,7 +367,7 @@ After (article): We haven't timed a 4090 or a 5090, and we haven't tested 16 GB 
 
 Cover the last sentence with your hand. If the piece is complete without it, delete it. Ending on a practical detail or on what you don't know is fine.
 
-Neighbour: a closing question to drive replies ("What's your experience been?") when you don't want the answer.
+Neighbor: a closing question to drive replies ("What's your experience been?") when you don't want the answer.
 
 ### 26. The flat report
 
@@ -379,7 +379,7 @@ After: I'd buy it again. I got mine in March and I stand for about two hours a d
 
 The after drops true figures the asker didn't need and keeps the one comparison that answers them. Choosing is what makes it sound like someone who knows the subject.
 
-Neighbour: variety for its own sake, where sentence openings are shuffled but the piece still recites everything.
+Neighbor: variety for its own sake, where sentence openings are shuffled but the piece still recites everything.
 
 ### 27. Sure about everything
 
@@ -393,7 +393,7 @@ Also (article): We only have that figure for those two.
 
 People who did the work know exactly where their knowledge stops and say it once, plainly, in the place it applies. Don't guess to fill the gap, and don't spread soft hedges over the things you do know.
 
-Neighbour: a disclaimer paragraph at the end ("Of course, your results may vary").
+Neighbor: a disclaimer paragraph at the end ("Of course, your results may vary").
 
 ---
 
@@ -403,7 +403,7 @@ Neighbour: a disclaimer paragraph at the end ("Of course, your results may vary"
 
 Spot it: a joke built from a template with the subject dropped in. "Plot twist:", "said no one ever", "X has entered the chat", "my wallet is crying", "tell me you're X without telling me", "we love to see it", "not me doing X", "the audacity", "this is fine", a pun on the subject's name, a list of three where the third is the joke, a fake headline, and slang the owner never uses ("no cap", "it's giving", "bestie", "slay"). Also a joke that explains itself, a "lol" or "😂" after its own punchline, and a run of jokes where every line is one.
 
-Before (a friend posts a photo of the burnt lasagne they made for their in-laws): Plot twist: the lasagne was the real guest of honour 😂 Chef's kiss, bestie!
+Before (a friend posts a photo of the burnt lasagne they made for their in-laws): Plot twist: the lasagne was the real guest of honor 😂 Chef's kiss, bestie!
 
 After: did they eat the corner piece or did you hide it
 
@@ -411,4 +411,29 @@ The before would work under any photo of any burnt dish. The after plays on the 
 
 Fix: cut the shape and look at the post again. Find the detail that is odd, sad or too much, and say the owner's reaction to that, made bigger or smaller than it was. If nothing in the post or the notes is funny, write the plain reply and say at hand-over that you had nothing to joke about.
 
-Neighbour: the same shape with fresher words. A new catchphrase is still a catchphrase.
+Neighbor: the same shape with fresher words. A new catchphrase is still a catchphrase.
+
+---
+
+## Naming the effect
+
+### 29. Pointing at an effect instead of producing it
+
+This is the habit behind many of the others. A model knows which marks go with good writing and reaches for the marks.
+
+Spot it:
+
+- **Quiet as a stand-in for subtle.** Things described as quiet, hushed, a whisper, a shadow, an echo, a ghost, softly humming, when nothing in the scene is quiet.
+- **Fabric as a stand-in for complex.** "Tapestry", "woven", "threads", "fabric of".
+- **Travel as a stand-in for interest.** "Journey", "step into", "delve", "explore", "dive in".
+- **A sense attached to an abstract thing.** A feeling that has a taste, a room that smells of dreams, a day with a texture.
+- **Depth with nothing in it.** A sentence that sounds profound and can't be said in plain words.
+- **A feeling named in place of the reason for it.** "Heartfelt", "deeply meaningful", "truly special", "what actually matters".
+- **Feeling the wrong size.** Big words for a small event.
+- **Telling the reader it was funny, moving or beautiful** in place of the thing that was.
+- **The mid-sentence question.** "And honestly?" "The result?"
+- **The insult formula.** "An X with Y and Z", where Y and Z are obvious or make no sense.
+
+Fix: say the actual thing. What happened, what was there, what the owner thought. If there is no actual thing behind the sentence, cut it.
+
+Neighbor: a fresher word doing the same job. Swapping "tapestry" for "mosaic" changes nothing.
