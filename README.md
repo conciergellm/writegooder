@@ -1,50 +1,81 @@
 # WriteGooder
 
-A free skill for Claude Code, Codex and the Claude app, with a short version you can paste into ChatGPT. WriteGooder does its work before any writing starts. The model has to find out who you are in the piece, who you're writing to and what you think about it, and only then does it write, once, from notes. It doesn't take a finished draft and strip the AI phrases out.
+WriteGooder is a free skill for Claude: a set of plain-text instructions that change how it writes for you. Before it writes a post, an email or a message, it works out what you mean and who it’s for, then writes new sentences the way a person would say them, and it never invents a fact. It works in the Claude app, claude.ai, Claude Code and Codex, and there’s a shorter version you can paste into ChatGPT. This is version 3.0.
 
-The same post opening, from the same test results, written by the same model:
+The same request, typed into a fresh Claude chat and then given to Claude with WriteGooder:
 
-> **Asked the usual way:** Most "best local LLM for a 3090" posts tell you what fits in 24 GB. Fewer tell you what the model can finish once it's loaded. Tokens per second tells you how fast a model talks. It doesn't tell you whether it can do a job.
+> **The request:** i need a short toast for my brothers 40th birthday dinner. he taught me to drive in his old truck and never once yelled at me even when i hit the mailbox. hes the one everybody calls when something breaks. keep it short im not good at this
 
-> **With WriteGooder:** We tested three Qwen models as agents on a PC with two RTX 3090s, and the one that fits on a single card finished the same jobs in about half the time of the one that needs both. I'd expected the two-card one to be the better agent, because it was bigger. I can't pin the difference on the models alone. The bigger one was allowed four times the thinking per turn, and we haven't rerun them matched.
+**Asked the usual way**
+
+> Forty years ago the world got someone who shows up when things break, never yells even when you destroy his mailbox, and somehow still lent me his truck after. Jamie — you're the person everyone calls because you're the person who actually comes. Happy 40th, I love you.
+
+Nobody told it the brother’s name, or that he lent the truck again afterwards.
+
+**With WriteGooder**
+
+> I'm not much for speeches, so I'll keep this short.
+>
+> My brother taught me to drive in his old truck, and he never yelled at me once, even when I hit the mailbox.
+>
+> That's just how he is, and it's probably why he's the one everybody calls when something breaks.
+>
+> So everybody, raise a glass. Happy 40th to my brother.
+
+There are more pairs on [the WriteGooder page](https://conciergellm.com/writegooder/?s=github&c=writegooder).
 
 ## Install
 
-**Claude Code**, from inside Claude Code:
+**Claude Code, with plugins:**
 
 ```
 /plugin marketplace add conciergellm/writegooder
 /plugin install write-gooder@writegooder
 ```
 
-**Codex, or Claude Code without the plugin system**
+**Codex, or Claude Code without plugins:**
 
 ```
 git clone https://github.com/conciergellm/writegooder
 ```
 
-Then run `Install_WriteGooder.cmd` on Windows or `sh install.sh` on a Mac or Linux. Both copy the `write-gooder` folder into `~/.claude/skills` and `~/.codex/skills`, replacing any older copy, or you can copy the folder there yourself. Start a new chat afterwards. It should start on its own when you ask for a post, an email or a reply that goes out under your name, and you can also ask for it by name: "use WriteGooder to write this."
+Then run `Install_WriteGooder.cmd` on Windows, or `sh install.sh` on Mac or Linux. Both copy the `write-gooder` folder into `~/.claude/skills` and `~/.codex/skills`.
 
-**The Claude app or claude.ai.** Download `write-gooder.skill` from the [latest release](https://github.com/conciergellm/writegooder/releases/latest) and upload it under Settings, Capabilities, Skills.
+**The Claude app or claude.ai:** download `write-gooder.skill` from the [latest release](https://github.com/conciergellm/writegooder/releases/latest), then upload it under Settings, Capabilities, Skills.
 
-**ChatGPT or another assistant.** Paste the contents of [`WriteGooder_For_ChatGPT.txt`](WriteGooder_For_ChatGPT.txt) into a project's instructions. It has no second reader, and we haven't tested it yet.
+**ChatGPT:** paste `WriteGooder_For_ChatGPT.txt` into a chat, or into a project’s instructions. It’s a shorter version, and we haven’t tested it yet.
+
+Once it’s installed, start a new chat and say “use WriteGooder to write this.” Then say what you want roughly, the way it comes out. You can type it fast or dictate it. Tidying it up is WriteGooder’s job.
 
 ## How it works
 
-Before writing, it notes who is speaking and the one person who'll read it, and it asks you up to three questions where it would otherwise have to guess what you think. It's told never to make up a view, a story or a feeling for you. Then it writes from its notes as you talking to that reader, and a sentence it can't trace back to a note gets deleted. A fresh copy of the model reads the result as the reader, and the sentences it trips on are fixed one at a time. We don't let it rewrite the whole piece, because every time it did, the AI sound came back.
+When you ask an AI to write something, you give it a rough set of ideas. An AI left to itself builds each sentence from the most common pieces, with no point of view behind it, and reaches for what good writing tends to have in it: feeling words, a made-up detail, a big closing line. When it has nothing of yours to go on, it makes things up.
 
-A list of 28 patterns we collected from our own drafts and from public lists is only used at the very end, as a cleanup. Two scripts check the draft along the way. They need Python 3 and nothing else, and the skill still works without them, minus those checks.
+WriteGooder has Claude do what a good writer does instead:
+
+1. It works out what you mean, in its own words, and who you’re writing to. Your facts go on a locked list: names, numbers, dates, what happened.
+2. It plans the order the reader needs, so each thought leads to the next.
+3. It writes new sentences, the way a person would say them to that reader. Your meaning stays and the wording is new.
+4. It goes back over each thought and looks for a clearer, more natural way to say it.
+5. It checks the piece against what you told it. Everything you gave it is there, and nothing has been added.
+6. It hands only the finished piece to a second AI that knows nothing about it. That reader says where it got lost or what sounded off, and WriteGooder fixes those sentences.
+
+You get the piece, with at most three short lines under it: any gap you need to fill, anything that goes a little past what you said so you can cut it, and one thing that would make the next one better. It doesn’t quiz you first.
+
+It takes your voice from the way you typed the request. If you paste in a couple of hundred words you wrote yourself, it matches how you write.
+
+Everything it tells the AI is plain text in the `write-gooder` folder, so you can read all of it.
 
 ## What to expect
 
-We tested it with Claude on three pieces, and a fresh copy of the same model judged each one. That's the model grading itself, so take it as a first look. An email written from the owner's own notes read to it as a person telling you what happened. A forum post with one opinion of the owner's in it read as a person, only just. A company reply written from a bare fact sheet still read as AI text with the patterns cleaned off. We haven't compared it with any other skill.
-
-If you give it nothing of your own, it can make the text clearer, and that's as far as it goes. It does better if you say the thing out loud, roughly, and paste the transcript in, because then it mostly cuts and orders your own words.
-
-A piece takes a few minutes, so keep it for things that go out under your name. It isn't built to get past AI detectors, and we haven't tested it against any. Nobody has run it on a small local model yet.
+- It can’t know a fact you didn’t give it. If the piece needs one, it leaves a gap in square brackets, like `[brand and model]`.
+- If you give it very little, you get a short piece. It won’t pad it, and it tells you what would let it say more.
+- It’s slower than a normal answer. In our tests a piece took between about 30 seconds and 2 minutes, where a normal answer takes a few seconds.
+- We’ve tested it with Claude only. We haven’t tested the shorter ChatGPT version yet, or small AI models that run on your own computer.
+- It isn’t made to get past AI detectors, and we haven’t tested it against any.
 
 ## Who made it
 
-Markus, a video editor and motion designer, made it with Claude over three days of trying to get an AI to write our own posts. In his words it's "just for anyone who wants their LLM to not sound like an AI." The longer write-up is at [conciergellm.com/writegooder](https://conciergellm.com/writegooder/?s=github&c=writegooder). It's on the Concierge LLM site because we'd like you to know Concierge exists.
+We make [Concierge](https://conciergellm.com/writegooder/?s=github&c=writegooder), an app that runs an AI on your own computer and gets work done for you. WriteGooder is free because we’d like people to know Concierge exists.
 
-MIT licence, copyright 2026 Movemint LLC.
+MIT license. Copyright 2026 Movemint LLC.
