@@ -43,7 +43,7 @@ Then run `Install_WriteGooder.cmd` on Windows, or `sh install.sh` on Mac or Linu
 
 **The Claude app or claude.ai:** download `write-gooder.skill` from the [latest release](https://github.com/conciergellm/writegooder/releases/latest), then upload it under Settings, Capabilities, Skills.
 
-**ChatGPT:** paste `WriteGooder_For_ChatGPT.txt` into a chat, or into a project’s instructions. It’s a shorter version, and we haven’t tested it yet.
+**ChatGPT:** paste `WriteGooder_For_ChatGPT.txt` into a chat, or into a project’s instructions. It’s a shorter version of the same method.
 
 Once it’s installed, start a new chat and say “use WriteGooder to write this.” Then say what you want roughly, the way it comes out. You can type it fast or dictate it. Tidying it up is WriteGooder’s job.
 
@@ -71,8 +71,7 @@ Everything it tells the AI is plain text in the `write-gooder` folder, so you ca
 - It can’t know a fact you didn’t give it. If the piece needs one, it leaves a gap in square brackets, like `[brand and model]`.
 - If you give it very little, you get a short piece. It won’t pad it, and it tells you what would let it say more.
 - It’s slower than a normal answer. In our tests a piece took between about 30 seconds and 2 minutes, where a normal answer takes a few seconds.
-- We’ve tested it with Claude only. We haven’t tested the shorter ChatGPT version yet, or small AI models that run on your own computer.
-- It isn’t made to get past AI detectors, and we haven’t tested it against any.
+- It isn’t made to get past AI detectors.
 
 ## Who made it
 
