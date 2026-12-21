@@ -33,13 +33,15 @@ There are more pairs on [the WriteGooder page](https://conciergellm.com/writegoo
 /plugin install write-gooder@writegooder
 ```
 
-**Codex, or Claude Code without plugins:**
+**Codex, or Claude Code without plugins:** download `WriteGooder_3.0.zip` from the [latest release](https://github.com/conciergellm/writegooder/releases/latest) and unzip it. On a Mac, double-click `Install on Mac.command`. On Windows, double-click `Install on Windows.cmd`. On Linux, or from a clone, run `sh install.sh`. Each one copies the `write-gooder` folder into `~/.claude/skills` and `~/.codex/skills`.
+
+**If the installer doesn't work,** paste this into Claude Code or Codex:
 
 ```
-git clone https://github.com/conciergellm/writegooder
+Install the WriteGooder skill for me. In my Downloads folder, find the WriteGooder_3.0 folder, and inside it the write-gooder folder (it has a SKILL.md file in it). Copy that whole write-gooder folder to .claude/skills/write-gooder in my home folder, replacing any older copy, and make the skills folder if it isn't there. If I have a .codex folder in my home folder, copy it to .codex/skills/write-gooder too. Then check that SKILL.md is in the new folder and tell me it's done.
 ```
 
-Then run `Install_WriteGooder.cmd` on Windows, or `sh install.sh` on Mac or Linux. Both copy the `write-gooder` folder into `~/.claude/skills` and `~/.codex/skills`.
+Or copy the `write-gooder` folder into `~/.claude/skills/` yourself. On a Mac, Command+Shift+G in Finder gets you to `~/.claude`. On Windows, type `%USERPROFILE%\.claude` into File Explorer's address bar.
 
 **The Claude app or claude.ai:** download `write-gooder.skill` from the [latest release](https://github.com/conciergellm/writegooder/releases/latest), then upload it under Settings, Capabilities, Skills.
 
